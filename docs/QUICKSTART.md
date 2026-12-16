@@ -108,7 +108,7 @@ Example `doorserver.json` entry:
   ]
 }
 ```
-
+https://discord.gg/TBVTPD4r3
 ### DOSBox-X setup
 Ensure the [serial] section of dosbox-x.conf contains:
 
@@ -147,7 +147,7 @@ serial1       = nullmodem
 @echo off
 set NODEDIR=%1
 set PORT=%2
-dosbox-x -c "config -set serial1 nullmodem server:127.0.0.1 port:%PORT%" ^
+dosbox-x -c "config -set serial1 nullmodem server:127.0.0.1 telnet:1 port:%PORT%" ^
          -c "mount c C:\DOORS\THT" ^
          -c "mount d %NODEDIR%" ^
          -c "c:" ^
@@ -161,7 +161,7 @@ dosbox-x -c "config -set serial1 nullmodem server:127.0.0.1 port:%PORT%" ^
 set NODE=%1
 set NODEDIR=%2
 set PORT=%3
-C:\dosbox-x\dosbox-x -c "config -set serial1 nullmodem server:127.0.0.1 port:%PORT%" ^
+C:\dosbox-x\dosbox-x -c "config -set serial1 nullmodem server:127.0.0.1 telnet:1 port:%PORT%" ^
          -c "mount d %NODEDIR%" ^
          -c "mount e E:\DOORS\LOD" ^
 		 -c "mount f E:\UTILS" ^
